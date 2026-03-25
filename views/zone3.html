@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zone 03 — Crystal Highlands</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+  <style>
+    :root { --accent: #e879f9; --accent-soft: #f0abfc; --accent-violet: #e879f9; }
+    .chip { color: #f0abfc; background: rgba(232,121,249,0.06); border-color: rgba(232,121,249,0.2); }
+    .orb-1 { background: radial-gradient(circle, rgba(232,121,249,0.1) 0%, transparent 68%); }
+  </style>
+</head>
+<body>
+  <div id="overlay" class="transition-overlay"></div>
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+  </div>
+  <main class="page">
+    <span class="chip">Zone 03 · East</span>
+    <h1 class="display">Crystal Highlands</h1>
+    <p class="body-text">
+      Jagged spires of rose quartz catch the light from all directions. The air here
+      hums at a frequency that makes your teeth ache — but you can't bring yourself to leave.
+    </p>
+    <div class="link-row">
+      <a href="/landing" class="btn-ghost">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 12H5M12 19l-7-7 7-7"/>
+        </svg>
+        Return to World
+      </a>
+    </div>
+  </main>
+  <script>
+    const overlay = document.getElementById('overlay');
+    requestAnimationFrame(() => requestAnimationFrame(() => overlay.classList.add('visible')));
+  </script>
+</body>
+</html>
