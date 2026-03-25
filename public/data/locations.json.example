@@ -1,0 +1,18 @@
+[
+  {
+    "id": "place-1",
+    "name": "Your Favourite Spot",
+    "lat": 40.7580,
+    "lng": -73.9855,
+    "image": "/assets/images/for_map/your-photo.jpg",
+    "description": "A note about this place and why it matters."
+  },
+  {
+    "id": "place-2",
+    "name": "Another Location",
+    "lat": 40.7061,
+    "lng": -74.0088,
+    "image": "",
+    "description": "Leave image empty to show a text-only popup."
+  }
+]

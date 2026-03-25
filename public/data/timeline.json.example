@@ -1,0 +1,23 @@
+[
+  {
+    "id": "photo-1",
+    "date": "January 2024",
+    "caption": "A short description of this moment.",
+    "image": "/assets/images/for_timeline/your-photo.jpg",
+    "alt": "Descriptive alt text for accessibility"
+  },
+  {
+    "id": "photo-2",
+    "date": "March 2024",
+    "caption": "Another memory worth keeping.",
+    "image": "/assets/images/for_timeline/another-photo.jpg",
+    "alt": "Alt text"
+  },
+  {
+    "id": "photo-3",
+    "date": "June 2024",
+    "caption": "Leave image empty to show a grey placeholder instead.",
+    "image": "",
+    "alt": ""
+  }
+]
